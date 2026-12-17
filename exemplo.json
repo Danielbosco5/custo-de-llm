@@ -1,0 +1,26 @@
+{
+  "chamadas": 30000,
+  "entrada": 2200,
+  "saida": 350,
+  "cache": 0.4,
+  "modelos": [
+    {
+      "nome": "Leve",
+      "entrada": 1.5,
+      "cache": 0.3,
+      "saida": 6
+    },
+    {
+      "nome": "Intermediário",
+      "entrada": 4,
+      "cache": 1,
+      "saida": 10
+    },
+    {
+      "nome": "Especialista",
+      "entrada": 6,
+      "cache": 0.8,
+      "saida": 15
+    }
+  ]
+}
